@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffdce8">
+<title>Three Months with Owl ♡</title>
+<style>
+:root{--pink:#ffe8f0;--pink2:#ffd2e1;--pink3:#f5a9c2;--rose:#d8799b;--deep:#8d4d68;--ink:#70465a;--paper:#fffafc;--line:#f1bfd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'Trebuchet MS',Arial,sans-serif;background:#fff3f7}
+button{font:inherit;cursor:pointer}.shell{max-width:900px;margin:0 auto;min-height:100vh;background:linear-gradient(180deg,#fff4f8,#ffe8f0 42%,#fff8fa);overflow:hidden;position:relative;box-shadow:0 0 45px #d98ca522}
+.browser{height:42px;background:#fffafd;border-bottom:1px solid #f3c7d6;display:flex;align-items:center;padding:0 15px;gap:7px;position:sticky;top:0;z-index:10}.dot{height:9px;width:9px;border-radius:50%;background:#f2a5bc}.dot:nth-child(2){background:#f4d18d}.dot:nth-child(3){background:#b7d3ad}.browser span{margin-left:auto;color:#d88ca6}
+.hero{min-height:calc(100svh - 42px);padding:42px 22px 55px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;background-image:radial-gradient(#f3aec5 1px,transparent 1px);background-size:25px 25px}.hero:before,.hero:after{position:absolute;color:#e89ab4;font-size:42px;opacity:.8}.hero:before{content:'♡';left:8%;top:12%;transform:rotate(-16deg)}.hero:after{content:'✿';right:8%;bottom:13%;transform:rotate(15deg)}
+.hero-card{max-width:540px;width:100%;background:#fff9fcdd;border:2px dashed #efb5c9;border-radius:30px;padding:28px 22px 30px;box-shadow:0 9px 0 #f7d1df;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c47b97}.hero h1{font:normal clamp(43px,10vw,70px)/1.05 Georgia,serif;color:var(--deep);margin:12px 0 4px}.hero h1 span{color:#e48eac}.owl-mark{width:250px;height:250px;margin:18px auto 14px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff 0 10%,#ffeaf1 11% 70%,#ffd6e4 71%);border:2px dashed #e9a4bb;box-shadow:0 7px 0 #f5d3df;animation:bob 3s ease-in-out infinite;font-size:150px}@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}.hero p{font-size:15px;line-height:1.8;margin:5px 0 20px}.btn{border:2px solid #fff;border-radius:999px;background:#e88eac;color:white;padding:13px 25px;font-weight:bold;box-shadow:0 5px 0 #c96e91;transition:.18s}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 #c96e91}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #c96e91}
+#main{display:none;padding:22px 18px 55px}.music{max-width:700px;margin:0 auto 20px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 4px 0 #f8dce6}.music .disc{font-size:25px;animation:spin 5s linear infinite;animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}.music.playing .disc{animation-play-state:running}.music-copy{flex:1}.music-copy b{display:block;color:var(--deep);font-size:14px}.music-copy small{color:#b77a91}.music button{border:0;border-radius:50%;width:42px;height:42px;background:#ffe6ee;color:#a95c7b;font-size:18px}.yt{display:none;max-width:700px;margin:10px auto 28px;border-radius:15px;overflow:hidden;border:1px solid var(--line);background:#fff;padding:8px}.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px;margin:0 auto 24px}.nav button{border:1px solid #efb8ca;background:#fff9fc;color:#a45e7a;border-radius:99px;padding:9px 13px;font-size:12px}.nav button:active{background:#ffdce8}.section{max-width:730px;margin:0 auto;padding:30px 0 38px;text-align:center;scroll-margin-top:70px}.section+.section{border-top:1px dashed #eab2c5}.tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#c47b97}h2{font:normal clamp(29px,7vw,42px) Georgia,serif;color:var(--deep);margin:9px 0 18px}.intro{max-width:570px;margin:0 auto;color:#80586b;font-size:14px;line-height:1.9}.letter{max-width:620px;text-align:left;margin:20px auto 0;padding:23px 23px 19px;background:#fffdfd;border:1px solid #f0c2d1;border-radius:18px;box-shadow:5px 6px 0 #f7dce5;position:relative}.letter:after{content:'♡';position:absolute;right:16px;top:9px;color:#e89bb4;font-size:23px}.letter p{font-size:14px;line-height:1.95;margin:0 0 12px}.letter .sign{text-align:right;color:#b66d89;font:italic 17px Georgia;margin:16px 0 0}
+.little-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px auto 0;max-width:620px}.flip{min-height:120px;border:0;background:transparent;padding:0;perspective:700px;text-align:left}.flip-inner{display:block;position:relative;min-height:120px;transition:transform .5s;transform-style:preserve-3d}.flip.open .flip-inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;padding:16px;border:1px solid #efbfd0;border-radius:17px;background:#fff;box-shadow:0 4px 0 #f8dfe7;backface-visibility:hidden;text-align:center}.face b{font:18px Georgia;color:#b56c88}.face small{font-size:11px;color:#b17a8e}.back{transform:rotateY(180deg);background:#fff1f6;color:#795267;font-size:13px;line-height:1.7}
+.timeline{max-width:600px;margin:22px auto;text-align:left}.moment{display:grid;grid-template-columns:54px 1fr;gap:13px;padding:0 0 20px}.num{height:42px;width:42px;border-radius:50%;background:#ffe3ed;border:1px solid #efb7ca;color:#bd6f8e;display:grid;place-items:center;font:19px Georgia}.moment-card{background:#fff;border:1px solid #f1c3d2;border-radius:15px;padding:14px 16px;box-shadow:0 3px 0 #f8dfe7}.moment-card small{font-size:10px;letter-spacing:1.5px;color:#c27c97}.moment-card h3{font:20px Georgia;color:#a45d79;margin:5px 0}.moment-card p{font-size:13px;line-height:1.75;margin:0}
+.promise-list{max-width:600px;margin:20px auto;display:grid;gap:10px}.promise{border:1px solid #efbfd0;background:#fff;border-radius:15px;padding:0;text-align:left;overflow:hidden;box-shadow:0 3px 0 #f8dfe7}.promise button{width:100%;border:0;background:transparent;padding:15px;display:flex;align-items:center;gap:12px;color:#9f5c77;text-align:left}.promise button strong{font:18px Georgia;flex:1}.promise .detail{display:none;padding:0 16px 15px 51px;font-size:13px;line-height:1.7;color:#79566a}.promise.open .detail{display:block}.promise .plus{font-size:20px;color:#d17e9b}
+.end-card{max-width:620px;margin:20px auto 0;padding:25px 22px;background:#fff;border:2px dashed #eeb6c9;border-radius:23px;box-shadow:0 6px 0 #f6d8e2}.end-card p{font-size:14px;line-height:1.9;margin:0}.end-card .signature{font:italic 19px Georgia;color:#b46c87;margin-top:17px}.footer{text-align:center;color:#bf8299;font-size:11px;padding:28px 10px 12px}.sprinkle{color:#e18eaa;letter-spacing:8px;font-size:18px;margin:13px 0}
+
+.surprise-wrap{max-width:620px;margin:20px auto 0;padding:25px 18px;background:linear-gradient(145deg,#fff7fa,#ffe5ee);border:2px dashed #eeb4c8;border-radius:24px;box-shadow:0 6px 0 #f6d8e2;position:relative;overflow:hidden}
+.surprise-wrap h3{font:24px Georgia,serif;color:#a45d79;margin:5px 0 10px}.surprise-wrap p{font-size:14px;line-height:1.85;margin:0 auto 16px;max-width:480px}
+.surprise-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.surprise-actions button{border:1px solid #e8a9bf;border-radius:999px;background:#fff;color:#a45d79;padding:11px 16px;font-weight:bold;box-shadow:0 3px 0 #f1d0dc}.surprise-actions button:active{transform:translateY(2px);box-shadow:0 1px 0 #f1d0dc}
+.hidden-note{display:none;margin:18px auto 0;max-width:470px;background:#fff;border:1px solid #efbfd0;border-radius:17px;padding:18px;color:#80586b;font-size:14px;line-height:1.8;animation:pop .35s ease}.hidden-note.show{display:block}@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.heart-pop{position:fixed;z-index:99;pointer-events:none;font-size:24px;animation:floatHeart 1.5s ease-out forwards}@keyframes floatHeart{0%{opacity:0;transform:translateY(10px) scale(.5)}15%{opacity:1}100%{opacity:0;transform:translateY(-130px) rotate(25deg) scale(1.3)}}
+@media(max-width:540px){.owl-mark{width:220px;height:220px;font-size:132px}.hero-card{padding:24px 17px}.little-grid{grid-template-columns:1fr}.flip,.flip-inner{min-height:105px}.music{padding:11px}.music-copy small{font-size:10px}.nav button{padding:8px 10px}}
+</style></head>
+<body><div class="shell">
+<div class="browser"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>♡</span></div>
+<header class="hero" id="top"><div class="hero-card">
+<div class="eyebrow">a little something for you</div><h1>Hi, Owl <span>♡</span></h1>
+<div class="owl-mark" aria-label="Owl">🦉</div>
+<p>There's something special for you.<br>Made with love, from Darrel.</p>
+<button class="btn" id="openBtn">Open this ♡</button>
+<div class="sprinkle">♡ ✿ ♡</div>
+</div></header>
+<main id="main">
+<div class="music" id="musicCard"><div class="disc">🎵</div><div class="music-copy"><b>Dewi · Alexa</b><small>Putar lagu kita di sini ♡</small></div><button id="musicBtn" aria-label="Tampilkan pemutar lagu">▶</button></div>
+<div class="yt" id="ytPlayer"><iframe id="ytFrame" title="Alexa Dewi official music video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<nav class="nav" aria-label="Navigasi halaman"><button data-target="letter">♡ Letter</button><button data-target="little">♡ Little things</button><button data-target="timeline">♡ Timeline</button><button data-target="promises">♡ Promises</button><button data-target="closing">♡ Closing</button></nav>
+<section class="section" id="letter"><div class="tag">sedikit dari aku buat kamu</div><h2>Happy 3 months, Owl ♡</h2>
+<div class="letter">
+<p>Happy three months, sayanggg!</p>
+<p>Makasih ya udah bertahan dan mau jalanin semuanya sama aku selama tiga bulan ini. Makasih juga udah jadi bagian dari hari hari aku. Aku seneng banget bisa punya kamu. Kamu gak perlu minta maaf terus, setiap orang punya kurangnya masing masing, termasuk aku. Kamu juga gak harus selalu jadi orang yang sempurna buat aku.</p>
+<p>Aku mau nerima kamu dengan segala sifat kamu. Mau bawel, rewel, ngambek, semuanya. Aku suka semua tentang kamu dan aku seneng banget bisa punya kamu. Jadi, kamu gak perlu ragu sama perasaan aku.</p>
+<p>Walaupun hubungan kita gak selalu mulus, aku berharap kita bisa terus saling belajar, saling memahami, dan sama sama memperbaiki diri.</p>
+<p>Pokoknya jangan bosen sama aku yaa. Aku masih mau banyak cerita, bercanda, berantem kecil, baikan lagi, dan ngelakuin banyak hal sama kamu.</p>
+<p>Aku sayangg kamu juga. Happy three months, Owl 🤍</p>
+<p class="sign">Darrel ♡</p>
+</div></section>
+<section class="section" id="little"><div class="tag">hal hal kecil tentang kamu</div><h2>Things I Like About You ♡</h2><p class="intro">Coba pencet satu satu yaa. Ada beberapa hal yang mau aku bilang tentang kamu. ૮ ˶ᵔ ᵕ ᵔ˶ ა</p>
+<div class="little-grid">
+<button class="flip"><span class="flip-inner"><span class="face"><b>♡ Cara kamu</b><small>pencet buat buka</small></span><span class="face back">Aku suka cara kamu jadi diri sendiri, dengan semua sifat yang kamu punya. ♡</span></span></button>
+<button class="flip"><span class="flip-inner"><span class="face"><b>♡ Cerita kamu</b><small>pencet buat buka</small></span><span class="face back">Aku suka dengerin cerita kamu, bahkan yang random sekalipun. Hehe.</span></span></button>
+<button class="flip"><span class="flip-inner"><span class="face"><b>♡ Waktu kita</b><small>pencet buat buka</small></span><span class="face back">Aku seneng setiap kali kita punya waktu buat ngobrol dan bercanda bareng.</span></span></button>
+<button class="flip"><span class="flip-inner"><span class="face"><b>♡ Semua tentang kamu</b><small>pencet buat buka</small></span><span class="face back">Banyak hal dari kamu yang aku suka. Pokoknya kamu, Owl. ♡</span></span></button>
+</div></section>
+<section class="section" id="timeline"><div class="tag">sedikit kilas balik</div><h2>Our Little Timeline ♡</h2>
+<div class="timeline">
+<div class="moment"><div class="num">01</div><div class="moment-card"><small>MONTH ONE</small><h3>Bulan pertama</h3><p>Awal dari cerita kita. Mulai saling kenal dan punya cerita sendiri.</p></div></div>
+<div class="moment"><div class="num">02</div><div class="moment-card"><small>MONTH TWO</small><h3>Bulan kedua</h3><p>Makin banyak cerita, candaan, dan momen yang kita lewati bareng.</p></div></div>
+<div class="moment"><div class="num">03</div><div class="moment-card"><small>MONTH THREE</small><h3>Bulan ketiga</h3><p>Sudah tiga bulan aja. Aku masih seneng jalanin semuanya sama kamu.</p></div></div>
+</div></section>
+<section class="section" id="promises"><div class="tag">tiga hal kecil dari aku</div><h2>Three Little Promises 🎀</h2><p class="intro">Pencet tombolnya kalau mau baca. ♡</p>
+<div class="promise-list">
+<div class="promise"><button><span>♡</span><strong>Selalu berusaha jujur</strong><span class="plus">＋</span></button><div class="detail">Aku mau kita bisa saling percaya dan cerita apa adanya.</div></div>
+<div class="promise"><button><span>♡</span><strong>Terus belajar memahami</strong><span class="plus">＋</span></button><div class="detail">Kita sama sama belajar mengenal satu sama lain, termasuk kurang dan lebihnya.</div></div>
+<div class="promise"><button><span>♡</span><strong>Tetap punya waktu buat kita</strong><span class="plus">＋</span></button><div class="detail">Aku mau kita tetap nyempetin waktu buat ngobrol dan jalanin cerita ini bareng.</div></div>
+</div></section>
+<section class="section" id="closing"><div class="tag">sebelum kamu selesai baca</div><h2>One More Thing, Owl ♡</h2>
+<div class="end-card"><p>Makasih ya buat tiga bulan ini. Aku seneng banget bisa punya kamu dan masih mau banyak hal sama kamu. Semoga kita bisa terus jalan bareng, saling belajar, dan punya lebih banyak cerita buat dikenang.</p><p style="margin-top:13px">Jangan bosen sama aku yaa. I love you, Owl! ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</p><div class="signature">Love, Darrel ♡</div></div>
+<div class="surprise-wrap">
+<div class="tag">pssst... ada satu lagi ♡</div>
+<h3>Eh, jangan tutup dulu!</h3>
+<p>Aku masih punya satu hal kecil buat kamu. Coba pencet tombolnya, Owl. ♡</p>
+<div class="surprise-actions"><button id="surpriseBtn">Buka surprise ♡</button><button id="heartBtn">Banjirin hati! 💗</button></div>
+<div class="hidden-note" id="surpriseNote">Hehe, ketemu juga surprise-nya! Makasih udah baca sampai sini. Ini halaman kecil yang aku siapin buat kamu, dan semoga setiap kali kamu buka lagi, kamu tetap inget kalau ada Darrel yang seneng banget punya Owl. Happy three months sekali lagi! ♡<br><br>૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</div>
+</div>
+<div class="sprinkle">୨୧ ♡ ୨୧</div></section>
+<div class="footer">made with love, just for Owl ♡</div>
+</main></div>
+<script>
+const openBtn=document.getElementById('openBtn'),main=document.getElementById('main');
+openBtn.addEventListener('click',()=>{main.style.display='block';main.scrollIntoView({behavior:'smooth'});});
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.target).scrollIntoView({behavior:'smooth'})));
+document.querySelectorAll('.flip').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+document.querySelectorAll('.promise button').forEach(b=>b.addEventListener('click',()=>{const p=b.closest('.promise');p.classList.toggle('open');b.querySelector('.plus').textContent=p.classList.contains('open')?'－':'＋'}));
+const musicBtn=document.getElementById('musicBtn'),yt=document.getElementById('ytPlayer'),frame=document.getElementById('ytFrame'),musicCard=document.getElementById('musicCard');let loaded=false;
+musicBtn.addEventListener('click',()=>{if(!loaded){frame.src='https://www.youtube-nocookie.com/embed/iLjhZMbMWvQ?autoplay=1&rel=0';loaded=true;yt.style.display='block';musicCard.classList.add('playing');musicBtn.textContent='♫';musicCard.querySelector('small').textContent='Pemutar lagu resmi YouTube';}else{yt.style.display=yt.style.display==='block'?'none':'block';musicBtn.textContent=yt.style.display==='block'?'♫':'▶';}});
+document.getElementById('surpriseBtn').addEventListener('click',()=>{document.getElementById('surpriseNote').classList.toggle('show');document.getElementById('surpriseBtn').textContent=document.getElementById('surpriseNote').classList.contains('show')?'Tutup dulu ♡':'Buka surprise ♡';});
+function hearts(){const symbols=['♡','💗','💕','💖','୨୧','✿'];for(let i=0;i<16;i++){const el=document.createElement('span');el.className='heart-pop';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=(8+Math.random()*84)+'vw';el.style.top=(60+Math.random()*30)+'vh';el.style.animationDelay=(Math.random()*.45)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),2100);}}
+document.getElementById('heartBtn').addEventListener('click',hearts);
+</script></body></html>
